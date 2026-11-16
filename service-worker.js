@@ -1,14 +1,14 @@
 "use strict";
 
-const CACHE_NAME="pokemon-sleep-grader-v14";
+const CACHE_NAME="pokemon-sleep-grader-v15";
 const APP_SHELL=[
   "./",
   "./index.html",
   "./styles.css",
   "./ui.css?v=9",
-  "./data.js?v=14",
-  "./engine.js?v=14",
-  "./app.js?v=14",
+  "./data.js?v=15",
+  "./engine.js?v=15",
+  "./app.js?v=15",
   "./manifest.webmanifest",
   "./favicon.svg",
   "./icon-192.png",
@@ -54,5 +54,6 @@ self.addEventListener("fetch",event=>{
     }
   })());
 });
+
 
 

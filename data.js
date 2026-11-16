@@ -1,10 +1,10 @@
 /* Pokémon Sleep public-stat snapshot. See THIRD_PARTY_NOTICES.md. */
 globalThis.PSG_DATA={
-  "version": "2026-10-26",
+  "version": "2026-11-16",
   "source": {
     "raenonx": "https://pks.raenonx.cc/kr",
-    "raenonxCheckedAt": "2026-10-26",
-    "neroliCommit": "b52bc32138ab834477b5cad70a25a952474f5f3a"
+    "raenonxCheckedAt": "2026-11-16",
+    "neroliCommit": "3a8bfc9233ff2abf68e90bb6eca4ac7c34b4d238"
   },
   "unlocks": [
     10,
@@ -45,6 +45,10 @@ globalThis.PSG_DATA={
     "SNOOZY_TOMATO": {
       "ko": "숙면토마토",
       "value": 110
+    },
+    "SNACKABLE_NUTS": {
+      "ko": "한 입 너츠",
+      "value": 112
     },
     "FANCY_EGG": {
       "ko": "특선에그",
@@ -8777,7 +8781,7 @@ globalThis.PSG_DATA={
       "pokedexNumber": 25,
       "ingredientPercentage": 13.1,
       "skillPercentage": 4.2,
-      "carrySize": 16,
+      "carrySize": 20,
       "previousEvolutions": 0,
       "remainingEvolutions": 0,
       "frequency": 2500,
@@ -13871,8 +13875,116 @@ globalThis.PSG_DATA={
       },
       "en": "Mismagius",
       "ko": "무우마직"
+    },
+    {
+      "id": "COTTONEE",
+      "specialty": "ingredient",
+      "pokedexNumber": 546,
+      "ingredientPercentage": 20.0,
+      "skillPercentage": 3.5,
+      "carrySize": 10,
+      "previousEvolutions": 0,
+      "remainingEvolutions": 1,
+      "frequency": 4600,
+      "berry": "PECHA",
+      "berryValue": 26,
+      "gender": "BALANCED_GENDER",
+      "genderRatio": [
+        0.5,
+        0.5
+      ],
+      "skill": "ChargeEnergyS",
+      "finalEvolutionId": "WHIMSICOTT",
+      "ingredients": {
+        "0": [
+          {
+            "id": "SNACKABLE_NUTS",
+            "amount": 2
+          }
+        ],
+        "30": [
+          {
+            "id": "SNACKABLE_NUTS",
+            "amount": 5
+          },
+          {
+            "id": "GLOSSY_AVOCADO",
+            "amount": 3
+          }
+        ],
+        "60": [
+          {
+            "id": "SNACKABLE_NUTS",
+            "amount": 7
+          },
+          {
+            "id": "GLOSSY_AVOCADO",
+            "amount": 5
+          },
+          {
+            "id": "SNOOZY_TOMATO",
+            "amount": 7
+          }
+        ]
+      },
+      "en": "Cottonee",
+      "ko": "소미안"
+    },
+    {
+      "id": "WHIMSICOTT",
+      "specialty": "ingredient",
+      "pokedexNumber": 547,
+      "ingredientPercentage": 19.9,
+      "skillPercentage": 3.8,
+      "carrySize": 17,
+      "previousEvolutions": 1,
+      "remainingEvolutions": 0,
+      "frequency": 2400,
+      "berry": "PECHA",
+      "berryValue": 26,
+      "gender": "BALANCED_GENDER",
+      "genderRatio": [
+        0.5,
+        0.5
+      ],
+      "skill": "ChargeEnergyS",
+      "ingredients": {
+        "0": [
+          {
+            "id": "SNACKABLE_NUTS",
+            "amount": 2
+          }
+        ],
+        "30": [
+          {
+            "id": "SNACKABLE_NUTS",
+            "amount": 5
+          },
+          {
+            "id": "GLOSSY_AVOCADO",
+            "amount": 3
+          }
+        ],
+        "60": [
+          {
+            "id": "SNACKABLE_NUTS",
+            "amount": 7
+          },
+          {
+            "id": "GLOSSY_AVOCADO",
+            "amount": 5
+          },
+          {
+            "id": "SNOOZY_TOMATO",
+            "amount": 7
+          }
+        ]
+      },
+      "en": "Whimsicott",
+      "ko": "엘풍"
     }
   ]
 };
+
 
 

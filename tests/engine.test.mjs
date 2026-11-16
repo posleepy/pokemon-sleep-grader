@@ -4,9 +4,9 @@ await import("../data.js");
 await import("../engine.js");
 const D=globalThis.PSG_DATA,E=globalThis.SleepGraderEngine;
 
-test("251 Pokémon records are complete and unique",()=>{
-  assert.equal(D.pokemon.length,251);
-  assert.equal(new Set(D.pokemon.map(p=>p.id)).size,251);
+test("253 Pokémon records are complete and unique",()=>{
+  assert.equal(D.pokemon.length,253);
+  assert.equal(new Set(D.pokemon.map(p=>p.id)).size,253);
   for(const p of D.pokemon){assert.ok(p.frequency>0,p.id);assert.ok(p.ingredients["0"].length,p.id);assert.ok(p.skill,p.id)}
 });
 test("Foongus and Amoonguss match the 2026-10-05 RaenonX snapshot",()=>{
@@ -23,10 +23,24 @@ test("Foongus and Amoonguss match the 2026-10-05 RaenonX snapshot",()=>{
 });
 test("version 3.9.0 Gengar adjustment and Halloween Eevee label are current",()=>{
   const gengar=E.getPokemon("GENGAR"),halloweenEevee=E.getPokemon("EEVEE_HALLOWEEN");
-  assert.equal(D.version,"2026-10-26");
+  assert.equal(D.version,"2026-11-16");
   assert.equal(gengar.ingredientPercentage,16.6);
   assert.equal(halloweenEevee.ko,"이브이(핼러윈)");
   assert.equal(halloweenEevee.remainingEvolutions,0);
+});
+test("Cottonee and Whimsicott match the 2026-11-16 release data",()=>{
+  const cottonee=E.getPokemon("COTTONEE"),whimsicott=E.getPokemon("WHIMSICOTT");
+  assert.deepEqual({specialty:cottonee.specialty,frequency:cottonee.frequency,carry:cottonee.carrySize,ingredient:cottonee.ingredientPercentage,skill:cottonee.skillPercentage},
+    {specialty:"ingredient",frequency:4600,carry:10,ingredient:20,skill:3.5});
+  assert.deepEqual({specialty:whimsicott.specialty,frequency:whimsicott.frequency,carry:whimsicott.carrySize,ingredient:whimsicott.ingredientPercentage,skill:whimsicott.skillPercentage},
+    {specialty:"ingredient",frequency:2400,carry:17,ingredient:19.9,skill:3.8});
+  assert.equal(cottonee.skill,"ChargeEnergyS");
+  assert.equal(D.ingredients.SNACKABLE_NUTS.ko,"한 입 너츠");
+  assert.equal(D.ingredients.SNACKABLE_NUTS.value,112);
+  assert.deepEqual(whimsicott.ingredients["30"].map(x=>[x.id,x.amount]),[["SNACKABLE_NUTS",5],["GLOSSY_AVOCADO",3]]);
+  assert.deepEqual(whimsicott.ingredients["60"].map(x=>[x.id,x.amount]),[["SNACKABLE_NUTS",7],["GLOSSY_AVOCADO",5],["SNOOZY_TOMATO",7]]);
+  assert.equal(E.analyze(E.defaultConfig("COTTONEE")).species.basisPokemon.id,"WHIMSICOTT");
+  assert.equal(E.getPokemon("PIKACHU_HOLIDAY").carrySize,20);
 });
 test("Misdreavus and Mismagius match the 2026-10-26 release data",()=>{
   const misdreavus=E.getPokemon("MISDREAVUS"),mismagius=E.getPokemon("MISMAGIUS");
@@ -56,7 +70,7 @@ test("a role-correct Ralts outranks a bad healer",()=>{
   const a=E.analyze(good),b=E.analyze(bad);assert.ok(a.current.topPct<b.current.topPct);assert.ok(a.current.topPct<15);assert.ok(b.current.topPct>85);assert.equal(a.species.basisPokemon.id,"GARDEVOIR");
 });
 test("representative outputs are finite",()=>{
-  for(const id of["GARDEVOIR","TORTERRA","SCEPTILE","MEW","MEWTWO","FOONGUS","AMOONGUSS","MISDREAVUS","MISMAGIUS"]){const r=E.analyze(E.defaultConfig(id));assert.ok(Number.isFinite(r.current.topPct),id)}
+  for(const id of["GARDEVOIR","TORTERRA","SCEPTILE","MEW","MEWTWO","FOONGUS","AMOONGUSS","MISDREAVUS","MISMAGIUS","COTTONEE","WHIMSICOTT"]){const r=E.analyze(E.defaultConfig(id));assert.ok(Number.isFinite(r.current.topPct),id)}
 });
 test("Mew supports every Almighty main-skill choice from RaenonX",()=>{
   assert.equal(E.versatileOptions.length,12);
@@ -196,5 +210,6 @@ test("Mew and Darkrai have no nature modifiers or nature advice",()=>{
   const r=E.defaultConfig("RALTS");
   assert.notEqual(E.metrics({...r,natureId:"CALM"}).helpsPerDay,E.metrics(r).helpsPerDay);
 });
+
 
 

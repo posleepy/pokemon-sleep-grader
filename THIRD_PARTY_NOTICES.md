@@ -2,7 +2,7 @@
 
 ## Neroli’s Lab
 
-The base helper-stat snapshot in **data.js** was generated from public data in [nerolis-lab/nerolis-lab](https://github.com/nerolis-lab/nerolis-lab), commit **b52bc32138ab834477b5cad70a25a952474f5f3a**. Newly released records and later balance changes are manually cross-checked against the official Pokémon Sleep announcements and RaenonX.
+The helper-stat snapshot in **data.js** is synchronized with public data in [nerolis-lab/nerolis-lab](https://github.com/nerolis-lab/nerolis-lab), commit **3a8bfc9233ff2abf68e90bb6eca4ac7c34b4d238**. Newly released records and balance changes are also cross-checked against official Pokémon Sleep announcements and RaenonX.
 
 Copyright 2025 Neroli’s Lab Authors. Licensed under the [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0).
 
@@ -15,4 +15,5 @@ Changes include compact serialization, Korean display names, ingredient normaliz
 ## Pokémon
 
 Pokémon and Pokémon Sleep are trademarks of their respective owners. This unofficial fan tool contains no Pokémon artwork, sprites or official logos.
+
 
