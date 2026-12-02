@@ -2,7 +2,7 @@
 
 ## Neroli’s Lab
 
-The helper-stat snapshot in **data.js** is synchronized with public data in [nerolis-lab/nerolis-lab](https://github.com/nerolis-lab/nerolis-lab), commit **3a8bfc9233ff2abf68e90bb6eca4ac7c34b4d238**. Newly released records and balance changes are also cross-checked against official Pokémon Sleep announcements and RaenonX.
+The helper-stat snapshot in **data.js** is synchronized with public data in [nerolis-lab/nerolis-lab](https://github.com/nerolis-lab/nerolis-lab), commit **e0097cea80b6d381adc4f8dbfa5b2d09c6f949b7**. Newly released records and balance changes are also cross-checked against official Pokémon Sleep announcements and RaenonX.
 
 Copyright 2025 Neroli’s Lab Authors. Licensed under the [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0).
 

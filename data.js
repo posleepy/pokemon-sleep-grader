@@ -1,10 +1,10 @@
 /* Pokémon Sleep public-stat snapshot. See THIRD_PARTY_NOTICES.md. */
 globalThis.PSG_DATA={
-  "version": "2026-11-16",
+  "version": "2026-12-02",
   "source": {
     "raenonx": "https://pks.raenonx.cc/kr",
-    "raenonxCheckedAt": "2026-11-16",
-    "neroliCommit": "3a8bfc9233ff2abf68e90bb6eca4ac7c34b4d238"
+    "raenonxCheckedAt": "2026-12-02",
+    "neroliCommit": "e0097cea80b6d381adc4f8dbfa5b2d09c6f949b7"
   },
   "unlocks": [
     10,

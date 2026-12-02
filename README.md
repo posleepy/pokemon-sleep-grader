@@ -4,13 +4,14 @@
 
 ## 바로 사용
 
-- **즉시 실행:** https://raw.githack.com/posleepy/pokemon-sleep-grader/main/index.html?v=15
+- **즉시 실행:** https://raw.githack.com/posleepy/pokemon-sleep-grader/main/index.html?v=16
 - **GitHub Pages(활성화 후):** https://posleepy.github.io/pokemon-sleep-grader/
 - **RaenonX 교차 확인:** https://pks.raenonx.cc/kr/rating
 
 ## 주요 기능
 
-- 2026-11-16 공개 데이터 기준 253종 검색(소미안·엘풍 포함)
+- 2026-12-02 공개 데이터 기준 253종 검색(소미안·엘풍 포함)
+- 12월 2일 기준 최신 공개 스냅샷과 전 종 능력치를 재대조했으며, 12월 7일 등장 예정인 히스이 가디·윈디는 실제 능력치 공개 후 반영
 - 신규 식재료 한 입 너츠와 소미안·엘풍의 식재료 구성·기초 능력치 반영
 - 홀리데이 피카츄의 최대 소지수 상향(16 → 20) 반영
 - Ver.3.9.0의 팬텀 식재료 확률 상향(16.1% → 16.6%) 반영

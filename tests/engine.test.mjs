@@ -23,7 +23,7 @@ test("Foongus and Amoonguss match the 2026-10-05 RaenonX snapshot",()=>{
 });
 test("version 3.9.0 Gengar adjustment and Halloween Eevee label are current",()=>{
   const gengar=E.getPokemon("GENGAR"),halloweenEevee=E.getPokemon("EEVEE_HALLOWEEN");
-  assert.equal(D.version,"2026-11-16");
+  assert.equal(D.version,"2026-12-02");
   assert.equal(gengar.ingredientPercentage,16.6);
   assert.equal(halloweenEevee.ko,"이브이(핼러윈)");
   assert.equal(halloweenEevee.remainingEvolutions,0);
